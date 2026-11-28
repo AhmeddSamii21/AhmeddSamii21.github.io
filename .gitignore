@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+_pages_test/
+_screens/
+_backup_src/
+_backup_i18n/
+*.bak
+test-screenshots/
+MASTER_PROGRESS.md

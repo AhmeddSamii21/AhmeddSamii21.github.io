@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+
+  /* Colors */
+  --color-bg: #0a0c12;
+  --color-surface: #141824;
+  --color-surface-hover: #1a1f2e;
+  --color-border: #252b3b;
+  --color-text: #f5f6fb;
+  --color-muted: #a0a8bc;
+  --color-accent: #7c5cff;
+  --color-accent-hover: #987fff;
+  --color-accent-soft: rgba(124, 92, 255, 0.14);
+  --color-on-accent: #ffffff;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 2.5rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 6rem;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.4);
+
+  /* Typography */
+  --font-sans: 'Inter', 'Segoe UI', Tahoma, Arial, system-ui, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(2rem, 5vw, 2.75rem);
+  --text-4xl: clamp(2.75rem, 11vw, 4.5rem);
+
+  /* Layout & motion */
+  --container: 1120px;
+  --transition: 180ms ease;
+}
+
+html[lang='ar'] h1,
+html[lang='ar'] h2,
+html[lang='ar'] h3 {
+  letter-spacing: 0;
+}
