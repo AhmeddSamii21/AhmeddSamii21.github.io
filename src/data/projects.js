@@ -32,8 +32,19 @@ export const projects = [
       en: 'A real estate management app for listings, clients and deals.',
     },
     tech: ['Vue 3', 'Express', 'Prisma', 'PostgreSQL'],
-    liveUrl: null,
+    liveUrl: 'https://ahmeddsamii21.github.io/estateos/',
     repoUrl: 'https://github.com/AhmeddSamii21/estateos',
-    note: { ar: 'المعاينة الحية قريبًا', en: 'Live demo coming soon' },
+  },
+  {
+    id: 'mal3abak',
+    title: { ar: 'Mal3abak', en: 'Mal3abak' },
+    category: { ar: 'حجز ملاعب كرة قدم وبادل', en: 'Football and padel court booking platform' },
+    description: {
+      ar: 'منصة حجز ملاعب كرة قدم وكورتات بادل في مصر: بحث بالمنطقة والرياضة، وساعات متاحة، وحجز ودفع عند الوصول.',
+      en: 'Football and padel court booking platform for Egypt: search by area and sport, available time slots, booking and pay on arrival.',
+    },
+    tech: ['React', 'Vite', 'TypeScript', 'CSS'],
+    liveUrl: 'https://ahmeddsamii21.github.io/mal3abak/',
+    repoUrl: 'https://github.com/AhmeddSamii21/mal3abak',
   },
 ]
