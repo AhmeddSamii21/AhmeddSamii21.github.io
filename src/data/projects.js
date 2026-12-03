@@ -49,7 +49,7 @@ export const projects = [
   },
   {
     id: 'arabity',
-    title: { ar: 'عربيتي', en: 'Arabity' },
+    title: { ar: 'عربيتي', en: 'Arabity / عربيتي' },
     category: { ar: 'منصة حجز تأجير سيارات', en: 'Car rental booking platform' },
     description: {
       ar: 'عرض تجريبي لحجز تأجير السيارات في مصر: 12 سيارة في 3 مدن، بحث وفلاتر حسب النوع والمدينة والسعر، صفحة تفاصيل السيارة مع الحجز والخصومات، وصفحة حجوزاتي مع إمكانية الإلغاء.',
