@@ -47,4 +47,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/mal3abak/',
     repoUrl: 'https://github.com/AhmeddSamii21/mal3abak',
   },
+  {
+    id: 'arabity',
+    title: { ar: 'عربيتي', en: 'Arabity' },
+    category: { ar: 'منصة حجز تأجير سيارات', en: 'Car rental booking platform' },
+    description: {
+      ar: 'عرض تجريبي لحجز تأجير السيارات في مصر: 12 سيارة في 3 مدن، بحث وفلاتر حسب النوع والمدينة والسعر، صفحة تفاصيل السيارة مع الحجز والخصومات، وصفحة حجوزاتي مع إمكانية الإلغاء.',
+      en: 'A car rental booking demo for Egypt: 12 cars across 3 cities, search and filters by type, city and price, car details with booking and discounts, and My Bookings with cancel.',
+    },
+    tech: ['React 19', 'Vite', 'TypeScript', 'plain CSS', 'Arabic RTL'],
+    liveUrl: 'https://ahmeddsamii21.github.io/arabity/',
+    repoUrl: 'https://github.com/AhmeddSamii21/arabity',
+  },
 ]
