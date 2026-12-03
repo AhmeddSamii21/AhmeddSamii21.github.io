@@ -59,4 +59,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/arabity/',
     repoUrl: 'https://github.com/AhmeddSamii21/arabity',
   },
+  {
+    id: 'naqlaya',
+    title: { ar: 'نقلاية', en: 'Naqlaya' },
+    category: { ar: 'منصة حجز نقل الأثاث', en: 'Moving furniture booking platform' },
+    description: {
+      ar: 'منصة حجز نقل أثاث في مصر: 8 شركات نقل، بأسعار تبدأ من 500 إلى 1,500 جنيه، بحث وفلاتر حسب المنطقة والسعر والخدمة وحجم الشاحنة، صفحات تفاصيل الشركات مع التقييمات، إجراء الحجز مع تقدير السعر المباشر، وصفحة حجوزاتي مع نافذة إلغاء داخل الصفحة.',
+      en: 'A moving furniture booking platform for Egypt: 8 moving companies, starting prices from 500 to 1,500 EGP, search and filters by area, price, service and truck size, company detail pages with reviews, a booking flow with live price estimate, and My Bookings with an in-page cancel modal.',
+    },
+    tech: ['React 19', 'Vite', 'TypeScript', 'plain CSS', 'Arabic RTL'],
+    liveUrl: 'https://ahmeddsamii21.github.io/naqlaya/',
+    repoUrl: 'https://github.com/AhmeddSamii21/naqlaya',
+  },
 ]
