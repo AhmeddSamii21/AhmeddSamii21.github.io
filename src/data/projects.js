@@ -71,4 +71,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/naqlaya/',
     repoUrl: 'https://github.com/AhmeddSamii21/naqlaya',
   },
+  {
+    id: 'shattabha',
+    title: { ar: 'شطبها', en: 'Shattabha / شطبها' },
+    category: { ar: 'منصة حجز وتصميم داخلي', en: 'Interior design and decor booking platform' },
+    description: {
+      ar: 'منصة حجز وتصميم داخلي — تصفح مصممين، filter by style/city/budget/rating، search by name. React + Vite، RTL عربي.',
+      en: 'A interior design and decor booking demo — browse designers, filter by style/city/budget/rating, search by name. React + Vite, Arabic RTL.',
+    },
+    tech: ['React', 'Vite', 'TypeScript', 'plain CSS', 'Arabic RTL'],
+    liveUrl: 'https://ahmeddsamii21.github.io/shattabha/',
+    repoUrl: 'https://github.com/AhmeddSamii21/shattabha',
+  },
 ]
