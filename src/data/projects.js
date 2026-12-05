@@ -83,4 +83,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/shattabha/',
     repoUrl: 'https://github.com/AhmeddSamii21/shattabha',
   },
+  {
+    id: 'tabibi',
+    title: { ar: 'طبيبي', en: 'Tabibi / طبيبي' },
+    category: { ar: 'حجز طبيب وعيادة', en: 'Doctor and clinic booking' },
+    description: {
+      ar: 'عرض تجريبي لحجز طبيب وعيادة — تصفح الأطباء، filter by specialty/area/price/rating، حجوزات مواعيد. React + Vite، RTL عربي.',
+      en: 'A doctor and clinic booking demo — browse doctors, filter by specialty/area/price/rating, book appointments. React + Vite, Arabic RTL.',
+    },
+    tech: ['React', 'Vite', 'TypeScript', 'plain CSS', 'Arabic RTL'],
+    liveUrl: 'https://ahmeddsamii21.github.io/tabibi/',
+    repoUrl: 'https://github.com/AhmeddSamii21/tabibi',
+  },
 ]
