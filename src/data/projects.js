@@ -95,4 +95,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/tabibi/',
     repoUrl: 'https://github.com/AhmeddSamii21/tabibi',
   },
+  {
+    id: 'sofra',
+    title: { ar: 'سفرة (Sofra)', en: 'Sofra / سفرة' },
+    category: { ar: 'منصة أكل بيتي من شيفات محليين', en: 'Home-cooked food platform from local chefs' },
+    description: {
+      ar: 'منصة أكل بيتي من شيفات محليين في مصر. اطلب من شيف في منطقتك، واختار من المنيو، واستلم طلبك سخن لحد باب البيت. فيها صفحات شيفات، وتفاصيل أطباق، وسلة وتشيك أوت، وطلبات، ومفضلة وتقييمات، وعروض وأكواد خصم، واشتراكات أسبوعية، ولوحة تحكم شيف، وتتبع طلب، ونقاط وخصومات، وباقات وعزومات جاهزة، وطبق اليوم.',
+      en: 'A home-cooked food platform from local chefs in Egypt: order from a local chef, choose from the menu, and receive hot food at your doorstep. Features chef pages, dish details, cart and checkout, orders, favorites and reviews, offers and discount codes, weekly subscriptions, chef dashboard, order tracking, points and discounts, ready bundles and gatherings, and dish of the day.',
+    },
+    tech: ['React', 'Vite', 'TypeScript'],
+    liveUrl: 'https://ahmeddsamii21.github.io/sofra/',
+    repoUrl: 'https://github.com/AhmeddSamii21/sofra',
+  },
 ]
