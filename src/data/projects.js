@@ -107,4 +107,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/sofra/',
     repoUrl: 'https://github.com/AhmeddSamii21/sofra',
   },
+  {
+    id: 'fawateery',
+    title: { ar: 'فواتيري (Fawateery)', en: 'Fawateery / فواتيري' },
+    category: { ar: 'تنظيم الفواتير المنزلية والشخصية', en: 'Household and personal bills organizer' },
+    description: {
+      ar: 'تطبيق عربي لتنظيم فواتير البيت والفواتير الشخصية في مصر: قوالب جاهزة، عدادات كهرباء ومياه وغاز، تقسيم فاتورة، دفع جزئي، توقع الشهر الجاي، وقفل برقم سري. البيانات على الجهاز وبيشتغل أوفلاين.',
+      en: 'Arabic RTL app for organizing Egyptian household and personal bills: ready templates, utility meters, bill splitting, partial payments, next-month forecast, PIN lock. On-device data, works offline.',
+    },
+    tech: ['React', 'Vite', 'TypeScript', 'PWA'],
+    liveUrl: 'https://ahmeddsamii21.github.io/fawateery/',
+    repoUrl: 'https://github.com/AhmeddSamii21/fawateery',
+  },
 ]
