@@ -119,4 +119,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/fawateery/',
     repoUrl: 'https://github.com/AhmeddSamii21/fawateery',
   },
+  {
+    id: 'lebsak',
+    title: { ar: 'لبسك (Lebsak)', en: 'Lebsak / لبسك' },
+    category: { ar: 'متجر ملابس أونلاين', en: 'Online clothing store' },
+    description: {
+      ar: 'متجر ملابس أونلاين بالعربي: أقسام من منيو جانبية، بحث، مفضلة، صفحة منتج بألوان ومقاسات ومساعد مقاس بالوزن، «معاك كام؟» بيركّب طقم على قد ميزانيتك، شنطة وكوبون خصم، والطلب بيتبعت جاهز على واتساب.',
+      en: 'Arabic online clothing store: categories from a side menu, search, favorites, product page with colors and sizes and a weight-based size helper, "Ma3ak Kam?" builds an outfit for your budget, cart and discount coupon, and the order is sent ready via WhatsApp.',
+    },
+    tech: ['React', 'Vite', 'TypeScript', 'Arabic RTL'],
+    liveUrl: 'https://ahmeddsamii21.github.io/lebsak/',
+    repoUrl: 'https://github.com/AhmeddSamii21/lebsak',
+  },
 ]
