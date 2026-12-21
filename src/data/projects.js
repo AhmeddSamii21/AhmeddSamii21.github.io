@@ -131,4 +131,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/lebsak/',
     repoUrl: 'https://github.com/AhmeddSamii21/lebsak',
   },
+  {
+    id: 'gameya',
+    title: { ar: 'جمعية — دفتر جمعية العيلة', en: 'Gameya — Family Association Ledger' },
+    category: { ar: 'إدارة الجمعيات', en: 'Savings association management' },
+    description: {
+      ar: 'تطبيق ويب عربي لإدارة الجمعيات: دفتر لكل جمعية، لينك خاص لكل عضو، تذكيرات واتساب وتنبيهات، طلبات دفع بإيصال، إحصائيات وتقارير، خطط مجانية ومدفوعة بلوحة إدارة.',
+      en: 'An Arabic web app for managing savings associations: a ledger for each association, a private link for each member, WhatsApp reminders and notifications, payment requests with receipts, statistics and reports, and free and paid plans with an admin dashboard.',
+    },
+    tech: ['React', 'Vite', 'Firebase', 'PWA'],
+    liveUrl: 'https://ahmeddsamii21.github.io/gameya/',
+    repoUrl: 'https://github.com/AhmeddSamii21/gameya',
+  },
 ]
