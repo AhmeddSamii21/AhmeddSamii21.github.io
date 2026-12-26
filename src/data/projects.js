@@ -143,4 +143,16 @@ export const projects = [
     liveUrl: 'https://ahmeddsamii21.github.io/gameya/',
     repoUrl: 'https://github.com/AhmeddSamii21/gameya',
   },
+  {
+    id: 'rentiva',
+    title: { ar: 'Rentiva — رينتيفا', en: 'Rentiva — رينتيفا' },
+    category: { ar: 'تأجير محلات وجراجات', en: 'Shops and garages rental platform' },
+    description: {
+      ar: 'منصة تأجير محلات وجراجات: بحث بالنشاط ودرجة مكان، أول دفعة حقيقية، حجز معاينة، عروض سعر وتفاوض، عقد نموذجي، لوحة مالك وإدارة إيجار.',
+      en: 'A platform for renting shops and garages: search by activity and location grade, a real first payment, viewing bookings, price offers and negotiation, a model contract, and an owner dashboard with tenancy management.',
+    },
+    tech: ['React', 'Vite', 'TypeScript', 'Tailwind'],
+    liveUrl: 'https://ahmeddsamii21.github.io/rentiva/',
+    repoUrl: 'https://github.com/AhmeddSamii21/rentiva',
+  },
 ]
